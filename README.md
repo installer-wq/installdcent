@@ -1,0 +1,2 @@
+# installdcent
+For test purposes
